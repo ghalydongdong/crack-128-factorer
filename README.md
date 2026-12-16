@@ -1,8 +1,8 @@
 # crack-128-factorer
 
-![make.fun](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)
-![rank](https://make.fun/badge/ghalydongdong/crack-128-factorer/rank.svg)
-![reward](https://make.fun/badge/ghalydongdong/crack-128-factorer/reward.svg)
+[![make.fun](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![rank](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/ghalydongdong/crack-128-factorer/rank.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
+[![reward](https://make.fun/badge/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb/ghalydongdong/crack-128-factorer/reward.svg)](https://make.fun/bounty/u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb)
 
 Fast prime factorization for up to 128 integers below 2^62. Reads `/input/<id>.in` (stdin fallback) and writes prime factors in non-decreasing order, one line per input, to `/output/<id>.out`.
 
